@@ -1,0 +1,35 @@
+cd ~/my-rnaseq-pipeline
+cat << 'EOF' > .gitignore
+# Nextflow cache, logs, and work directory
+work/
+.nextflow/
+.nextflow.log*
+trace-*.txt
+report-*.html
+timeline-*.html
+dag-*.html
+
+# Pipeline inputs and outputs
+data/
+results/
+
+# Safety net for large genomic/sequencing files anywhere in the repo
+*.fastq
+*.fastq.gz
+*.fq
+*.fq.gz
+*.bam
+*.bam.bai
+*.sam
+*.ht2
+*.gtf
+*.gff
+*.fa
+*.fasta
+
+# R / RStudio temporary files
+.Rhistory
+.RData
+.Rproj.user/
+
+
