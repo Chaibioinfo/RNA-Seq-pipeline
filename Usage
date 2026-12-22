@@ -1,0 +1,20 @@
+Requirements
+
+Nextflow (>= 26.x)
+Docker (enabled in nextflow.config)
+Default resource limits in nextflow.config are tuned for local laptops (2 CPUs, 6 GB RAM).
+
+Usage
+
+Option 1: End-to-End Mode (from raw paired-end FASTQs)
+nextflow run main.nf \
+  --reads "data/*_{1,2}.fastq.gz" \
+  --index_dir data/ref_genome \
+  --gtf data/soybean_gtf/Glycine_max.Glycine_max_v2.1.57.gtf \
+  --metadata data/metadata_PRJDB11892.csv
+
+Option 2: Counts-Only Mode (skip alignment and quantification)
+Supports both clean .csv count matrices (Geneid in column 1) and raw featureCounts .txt outputs.
+nextflow run main.nf \
+  --counts data/PRJDB11892_clean_counts_matrix.csv \
+  --metadata data/metadata_PRJDB11892.csv
