@@ -1,0 +1,19 @@
+Results are published to results/:
+
+results/trimmed/ — Trimmed FASTQs and fastp HTML reports
+
+results/bam/ — Coordinate-sorted BAM files
+
+results/counts/ — gene_counts.txt and gene_counts.txt.summary
+
+results/deseq2/ —
+
+deseq2_all_results.csv (all tested genes sorted by padj)
+
+deseq2_significant_DEGs.csv (padj < 0.05 and |log2FoldChange| >= 1)
+
+normalized_counts.csv
+
+pca_plot.pdf (VST PCA plot)
+
+volcano_plot.pdf
